@@ -4,13 +4,13 @@ _It provides an apt overview of the project, thus being a concise way to compreh
 
 **Introduction**
 
-**Goal of the project--**
+**Goal of the project**
 -The reach and rate of disinformation in post world war-2 globalization era is getting higher day by day.
 -Thus, the purpose of this project is to bring awareness in the various fields this is prevalent, so consumers and producers 
 can follow up with caution.
 -I intend to recommend various practices to dodge dis-information and put the medium of dis-info to better use.
 
-**Limitations of existing projects--**
+**Limitations of existing projects**
 -The existing efforts to tackle this are sadly minimal in exposure and are not well integrated i.e, they rely heavily on user's
 discretion.
 -The aggressive nature of dis-info campaigns are turning heads from mass-awareness
