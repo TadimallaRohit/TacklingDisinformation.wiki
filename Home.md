@@ -67,9 +67,13 @@ _social aspects._
 _-Widening of project's scope would see efforts towards informing and analyzing on the many elements that for the social sphere_
 
 Sources-
+
 Few of the many sources-
+
 nytimes articles on this subject, ex-Atleat 70 Countries Have had dis-information campaigns.
+
 Game Theory-Food theory on milk
+
 Links to be added shortly.
 
 
