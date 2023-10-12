@@ -10,7 +10,7 @@ _It provides an apt overview of the project, thus being a concise way to compreh
 can follow up with caution.
 -I intend to recommend various practices to dodge dis-information and put the medium of dis-info to better use.
 
-**limitations of existing projects--**
+**Limitations of existing projects--**
 -The existing efforts to tackle this are sadly minimal in exposure and are not well integrated i.e, they rely heavily on user's
 discretion.
 -The aggressive nature of dis-info campaigns are turning heads from mass-awareness
@@ -19,7 +19,7 @@ discretion.
 -The low amount of discretion this topic is bringing made us to explore and cultivate solutions for this subject
 -It is highly relevant than ever to combat the wide-spread dis-info campaigns rampant today.
 
-Problem statement
+**Problem statement**
 
 -Various social groups or blindsided masses are propagating the spread of Dis-information campaigns .It is resultant of 
 the reach and rate of disinformation in post world war-2 globalization era, which is getting higher day by day.
@@ -52,7 +52,7 @@ and options are provided to the user
 -My recommendation is then provided to the user and recommend various practices to dodge dis-information and put the medium of dis-info to better use.
 -Then, I provide an option to return to the main page again overriding the predefined method.
 
-**User Interface******
+**User Interface**
 
 
 _-My aim on the user-end was to provide a swift and effortless navigation of the program._
